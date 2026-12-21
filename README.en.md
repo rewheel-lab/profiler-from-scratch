@@ -21,6 +21,8 @@ That is all you need. No other tools or libraries are used.
 Starting in Episode 2, we use `text.h` and `text.cpp` (`draw_text`) to show numbers and text on screen. These files are copied as they are from Episode 2 of the "Font Renderer from Scratch in C++" series, where we draw numbers with pixel-art text.
 That episode explains how the text tool works. In this series, we only use it to draw text, so you can follow along without reading its code.
 
+Starting in Episode 3, we use `draw_line`, a function that draws a line. It is copied as it is into `main.cpp` from Episode 2 of the "Rasterizer from Scratch in C++" series, where we draw a line.
+
 ## Episode folders
 Each episode has two folders:
 
